@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+    
+    <head>
+    <title>Icon Template Square</title>
+        <style>
+            body {
+                background-image: url('Grassy.jpg');
+                background-size: cover;
+                background-repeat: no-repeat;
+                background-attachment: fixed;
+                margin: 0;
+                padding: 0;
+            }
+            .grid {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                gap: 70px 40px;
+                max-width: 900px;
+                margin: 20px auto;
+            }
+            .image-container {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                width: 240px;
+                aspect-ratio: 1 / 1;
+                padding: 24px;
+                border-radius: 50%;
+                background: rgba(255, 255, 255, 0.92);
+                box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+                box-sizing: border-box;
+            }
+            img {
+                max-width: 100%;
+                max-height: 100%;
+                object-fit: contain;
+            }
+        </style>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/buzz/1.2.1/buzz.min.js"></script>
+    </head>
+
+    <body>
+<script> 
+
+var sound1 = new buzz.sound("sound/Leopard.mp3"); 
+window.onload = function(){
+    document.getElementById('Leo').addEventListener("mousedown", function(){
+        sound1.play();
+    });
+
+var sound2 = new buzz.sound("sound/Elephant.mp3"); 
+    document.getElementById('Ele').addEventListener("mousedown", function(){
+        sound2.play();
+    });
+
+var sound3 = new buzz.sound("sound/Bear.mp3");
+    document.getElementById('Bea').addEventListener("mousedown", function(){
+        sound3.play();
+    });
+
+var sound4 = new buzz.sound("sound/Butterfly.mp3");
+    document.getElementById('But').addEventListener("mousedown", function(){
+        sound4.play();
+    });
+
+var sound5 = new buzz.sound("sound/Frog.mp3");
+    document.getElementById('Fro').addEventListener("mousedown", function(){
+        sound5.play();
+    });
+
+var sound6 = new buzz.sound("sound/Orangutan.mp3");
+    document.getElementById('Ora').addEventListener("mousedown", function(){
+        sound6.play();
+    });
+
+var sound7 = new buzz.sound("sound/Panda.mp3");
+    document.getElementById('Pan').addEventListener("mousedown", function(){
+        sound7.play();
+    });
+
+var sound8 = new buzz.sound("sound/Turtle.mp3");
+    document.getElementById('Tur').addEventListener("mousedown", function(){
+        sound8.play();
+    });
+
+var sound9 = new buzz.sound("sound/Whale.mp3");
+    document.getElementById('Wha').addEventListener("mousedown", function(){
+        sound9.play();
+    });
+}
+</script>
+        <div class="grid">
+            <div class="image-container"><img id="Ele" src="img/Elephant1.png" onmouseover="this.src='img/Elephant2.png';" onmouseout="this.src='img/Elephant1.png';"/></div>
+            <div class="image-container"><img id="Leo" src="img/Leopard1.png" onmouseover="this.src='img/Leopard2.png';" onmouseout="this.src='img/Leopard1.png';"/></div>
+            <div class="image-container"><img id="Bea" src="img/Bear1.png" onmouseover="this.src='img/Bear2.png';" onmouseout="this.src='img/Bear1.png';"/></div>
+            <div class="image-container"><img id="But" src="img/Butterfly1.png" onmouseover="this.src='img/Butterfly2.png';" onmouseout="this.src='img/Butterfly1.png';"/></div>
+            <div class="image-container"><img id="Fro" src="img/Frog1.png" onmouseover="this.src='img/Frog2.png';" onmouseout="this.src='img/Frog1.png';"/></div>
+            <div class="image-container"><img id="Ora" src="img/Orangutan1.png" onmouseover="this.src='img/Orangutan2.png';" onmouseout="this.src='img/Orangutan1.png';"/></div>
+            <div class="image-container"><img id="Pan" src="img/Panda1.png" onmouseover="this.src='img/Panda2.png';" onmouseout="this.src='img/Panda1.png';"/></div>
+            <div class="image-container"><img id="Tur" src="img/Turtle1.png" onmouseover="this.src='img/Turtle2.png';" onmouseout="this.src='img/Turtle1.png';"/></div>
+            <div class="image-container"><img id="Wha" src="img/Whale1.png" onmouseover="this.src='img/Whale2.png';" onmouseout="this.src='img/Whale1.png';"/></div>
+        </div>
+        
+    </body>
+    
+</html>
